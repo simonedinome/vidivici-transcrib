@@ -1,0 +1,13 @@
+{
+  "name": "tiktok-transcriber",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y ffmpeg && pipx install uv && uv sync",
+  "secrets": {
+    "SCRAPECREATORS_API_KEY": { "description": "API key ScrapeCreators (app.scrapecreators.com)" },
+    "GEMINI_API_KEY": { "description": "API key Google AI Studio" },
+    "OPENAI_API_KEY": { "description": "Solo per --mode audio --audio-engine whisper" }
+  },
+  "customizations": {
+    "vscode": { "extensions": ["ms-python.python"] }
+  }
+}
